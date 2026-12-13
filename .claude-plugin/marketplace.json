@@ -1,0 +1,15 @@
+{
+  "name": "claude-code-installed",
+  "owner": { "name": "fabiofeti" },
+  "metadata": {
+    "description": "One Claude Code mod: a pane that lists the installed plugins, skills and built-in commands."
+  },
+  "plugins": [
+    {
+      "name": "instalados",
+      "source": "./",
+      "description": "Pane /instalados: installed plugins, skills and built-in commands in tabs, grouped by origin, with a filter and details.",
+      "version": "0.1.0"
+    }
+  ]
+}

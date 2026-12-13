@@ -1,0 +1,6 @@
+{
+  "name": "instalados",
+  "version": "0.1.0",
+  "description": "Painel /instalados: plugins, skills e comandos nativos em abas, agrupados por origem, com filtro e detalhes.",
+  "types": "./types/index.d.ts"
+}
